@@ -16,6 +16,10 @@ query_cache_size=64M
 # Installing MariaDB in a container
 1. [MariaDB Container Documentation](https://mariadb.com/kb/en/installing-and-using-mariadb-via-docker/)
 
+# Migrating existing data
+1. Export all data using xbvr's built-in export function (Data import/export)
+2. Once you have xbvr running with MariaDB, import all data.
+
 # Connecting xbvr to MariaDB
 1. (from ssh) Log into MariaDB using the root password set earlier
 `mysql -u root -p`
