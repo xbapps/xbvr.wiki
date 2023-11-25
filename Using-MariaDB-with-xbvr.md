@@ -16,6 +16,31 @@ query_cache_size=64M
 # Installing MariaDB in a container
 1. [MariaDB Container Documentation](https://mariadb.com/kb/en/installing-and-using-mariadb-via-docker/)
 
+
+# Basic Docker Compose with MariaDB
+Alternatively, here is a simple docker-compose.yml example to get XBVR up and running with MariaDB:
+```
+services:
+  mariadb:
+    image: mariadb
+    environment:
+      - MARIADB_RANDOM_ROOT_PASSWORD=1
+      - MARIADB_USER=xbvr
+      - MARIADB_PASSWORD=MyPassword123
+      - MARIADB_DATABASE=xbvr
+    restart: unless-stopped
+  xbvr:
+    image: ghcr.io/xbapps/xbvr
+    environment:
+      - DATABASE_URL=mysql://xbvr:MyPassword123@mariadb:3306/xbvr?charset=utf8mb4&collation=utf8mb4_unicode_ci&parseTime=True&loc=Local
+    ports:
+      - 9999:9999
+    volumes:
+      - ./videos:/videos/
+      - ./config:/root/.config/
+    restart: unless-stopped
+```
+
 # Migrating existing data
 1. Export all data using xbvr's built-in export function (Data import/export)
 2. Once you have xbvr running with MariaDB, import all data.
@@ -36,7 +61,6 @@ If using Docker commandline, add this snippet
 `-e DATABASE_URL='mysql://xbvr:MyPass.456@192.168.1.1:3306/xbvr?charset=utf8mb4&collation=utf8mb4_unicode_ci&parseTime=True&loc=Local' \`
 
 For GUI management, add `DATABASE_URL` as an environment variable in the xbvr container, with the string above as the value.
-
 # Managing MariaDB
 ## Monitoring the MariaDB logs
 Synology example, uses Synology hostname for log file name:
