@@ -28,6 +28,8 @@ services:
       - MARIADB_USER=xbvr
       - MARIADB_PASSWORD=MyPassword123
       - MARIADB_DATABASE=xbvr
+    volumes:
+      - ./mariadb:/var/lib/mysql
     restart: unless-stopped
   xbvr:
     image: ghcr.io/xbapps/xbvr
