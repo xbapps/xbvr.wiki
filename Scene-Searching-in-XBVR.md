@@ -9,8 +9,8 @@ When you search for **Making Up Is Hard To Do**, you are probably wanting scenes
 * no field is more important than another, while you are naturally most interested in the title, a match in the description is of equal importance
 
 ## Ranking Results
-* Scenes are ranked based on their score, which is the sum of scores for individual aspects of the search process
-* rare words have score higher than commonly occurring words
+* scenes are ranked based on their score, which is the sum of scores for individual aspects of the search process
+* rare words have a score higher than commonly occurring words
 * the score increases the more a occurs, ie if **Hard** occurs 5 times in any field in one scene, it score will be higher than if it only occurred twice
 * a match in short text will score higher than long text, ie the score for matching the same word in a description with 10 words and a description with 100 words will be different
 * the scene scores used for ranking only have meaning for that query.  Running the same query a month later could give different results.  The scores are only relavant to other scenes in that query.  A score from one query of 10 doesn't mean it is a better match than a score of 7 in another query.
