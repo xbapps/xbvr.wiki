@@ -72,3 +72,11 @@ Attributes, filter a variety of different conditions.  The available Attributes 
 * In An Aka Group
 * Multiple Stashdb Links
 * Has Image
+
+## Actor filters, dependent on your data
+* Cup Size
+* Hair Color
+* Eye Color
+* Nationality
+* Ethnicity
+* Breast Type
