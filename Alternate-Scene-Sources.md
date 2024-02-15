@@ -1,4 +1,4 @@
-Alternate Scene Sources allows to matching scenes from one site with scenes from another site.  e.g. You might have configured scraping scenes from Sexbabesvr, but you have subscriptions to SLR or VRPorn and download from these. You can match the Sexbabesvr scenes on SLR or VRPorn with the scenes you scraped from Sexbabesvr.  This doesn't generate an extra scenes; instead, it establishes a link from the scenes scraped from Sexbabesvr to corresponding matches on other sites. 
+Alternate Scene Sources allows you to matche scenes from one site with scenes from another site. You might have configured scraping scenes from SexBabesVR, but you have a subscription to an aggregator like SexLikeReal or VRPorn and download from there instead. You can now match the SexBabesVR scenes on SLR or VRPorn with the scenes you scraped directly from SexBabesVR.  This doesn't generate extra scenes; instead, it establishes a link from the scenes scraped from SexBabesVR to corresponding matches on other sites. 
 
 # Features
 * Filter scenes which are "Available from Alternate Sites".
@@ -13,12 +13,13 @@ Alternate Scene Sources allows to matching scenes from one site with scenes from
 * Match multiple scenes to an XBVR scene, e.g. a POV/Voyeur or an Original/Remastered scene from the Alternate, may only match to a single scene on the main site
 * Override matches
  
-To set up an Alternate Source for Scenes, create a new Custom Site and specify the site you are matching it with in the 'Main Site' dropdown selection.  "It is recommended to specify an Avatar URL for the Site hosting the studio, such as SLR, VRPorn, POVR, not Sexbabesvr. This is the icon is shown in the scene card for links to alternate sources, it makes more sense to show icons for the hosting site, not just more Sexbabes icons.
+To set up an Alternate Source for Scenes, create a new Custom Site and specify the site you are matching it with in the 'Main Site' dropdown selection. 
+It is recommended to specify an Avatar URL for the Site hosting the Alternate, such as SLR, VRPorn, POVR, not the actual studio, like SexBabesVR. This is the icon is shown in the scene card for links to alternate sources. It makes more sense to show icons for the hosting site, i.e. an SLR or POVR logo, and not just more SexBabesVR icons.
 
 # Match Parameters
 Scenes are matched from alternate sources with your XBVR scenes using the QuickFind search engine.  To understand more of the search functions, see https://github.com/xbapps/xbvr/wiki/Scene-Searching-in-XBVR.
 
-In most cases the default search matching parameters will work well without change, but there are cases where a site can or should be modified to make better matches.  The following fields are used for matching:
+In most cases the default search matching parameters will work well without changes, but there are cases where a site can or should be modified to make better matches.  The following fields are used for matching:
 * Title
 * Release Date
 * Duration
@@ -49,12 +50,12 @@ The following parameters can be modified for each site.
    * Boost Factor for matches - default 0.25.
 
 # Global Options (Options/Advance/Alternate Sites)
-* **ink Scenes After Scraping**.  By default, the system will try to establish link between scenes at the main site and the alternate sites after scraping. Alternatively, you can set up a Task Schedule.  If you need to run a number of scrapes of create a number of individual scenes, you can disable link so it doesn't run every time and reenable it when done.
+* **Link Scenes After Scraping**.  By default, the system will try to establish link between scenes at the main site and the alternate sites after scraping. Alternatively, you can set up a Task Schedule.  If you need to run a number of scrapes of create a number of individual scenes, you can disable link so it doesn't run every time and reenable it when done.
 * **Include Scenes from Alternate Sites in File Matching**.  If there are expected filenames available on the alternate site, it will try to match on these filename if no filenames from the main sites scene matched.
 * **Include Scenes from Alternate Sites when filtering/sorting Scenes for Scripts** This allows you also use whether Funscripts are available from the Alternate Site when using the Attribute filters for **Has Script Download** or the sorting scenes by **Published Script Added**.  This will have a performance impact when using these options.  Disable it if it is a problem on your system.
 * **Ignore Scenes Released Prior To**.  This option allows you to ignore scenes released on Alternate sites prior to the specified date.  Experience is matching a lot of older scenes will generate more mismatches.  This applies to all sites, but you can override this date on an individual Alternate Site. 
 
-Therre are also a number of Functions you can run
+There are also a number of Functions you can run
 * **Clear scene links - keep edits** If you wish to try new Match Parameters this will allow you to clear out all links, but keep ones you have manually corrected or deleted
 * **Clear scene links** If you wish to try new Match Parameters this will allow you to clear out all links including manual changes you have made.
 * **Re-link scenes** Manually run the link process
@@ -62,7 +63,7 @@ Therre are also a number of Functions you can run
 # Mismatches
 There will inevitably there will be mismatches.  And success matching between sites will vary. e.g. matching between Baberoticavr and VRPorn is fairly successful.  There are all sorts of issues that can arise. 
 * Baberotica have relatively short scenes, so duration is less useful due to so many more scenes with the same duration.  Actresses are often used multiple times. When a scene can be released on Baberotica and other sites can vary quite a bit.  Some scenes can be released with a title such as "Actor Name 03" and then changed a few days later to a more descriptive title, which is then used long term.  There are scenes that appear on some site but not on Baberotica. Despite these issues, VRPorn still matches surprisingly well.  However, SLR makes things more difficult changing the title and description to something _Completely_ different.  
-* LethalHardcore, Sinsvr and VRConk often have scenes available on alternate sites but not the main site.  
+* LethalHardcore, SinsVR, and VRConk often have scenes available on alternate sites but not the main site.  
 
 While Normal day to day matching of new scenes with standard default matching parameters may produce good results, initially matching all existing scenes may have more discrepancies, just more options to match scenes with.  If this is a problem and you don't want to manually address mismatches, you can set a start date and ignore old scenes.
 
