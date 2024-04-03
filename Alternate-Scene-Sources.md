@@ -86,7 +86,7 @@ I cannot possibly check how well matching works between different sites.  Commun
 | CzechVR Sites | VRPorn             | Set Do not match on release date.  These are often quite a bit later and may not follow a pattern, eg 3 months after release |
 | NaughtyAmericaVR | VRPorn | You will need to set up a Custom Site for each NA sub-site on VRPorn, eg Thundercock, My Friends Hot Mum, PSE <br> Set Do not match on release date.  These are often quite a bit later and only select titles |
 | Tonight's Girlfriend | VRPorn | Set Do not match on release date.  These are often quite a bit later and only select titles |
-| VRSexperts (SLR) <br> LustReality (SLR)| VRPorn <br> POVR | On alternate sites scenes get switched between these two studios. <br>* Only work around is to delete site search field when manually matching scenes that are mismatched. <br>* The titles do not appear to change. |
+| VRSexperts (SLR) <br> LustReality (SLR)| VRPorn <br> POVR | On alternate sites scenes get switched between these two studios. <br>* Only work around is to delete site search field when manually matching scenes that are mismatched. <br>* The titles do not appear to change. <br>* VRSexperts currently broken for POVR due to junk trailers from 18VR being listed for this studio |
 | DeepInSex (SLR) | VRPorn | VRPorn will sometimes have scenes listed for DeepInSex (SLR) before the main site does.  This means the scene will create a mismatch, as the correct scene does not yet exist. <br>* Set Keep relinking, e.g. 21 days. This will remove the incorrect mismatch and make a new best match <br> * Optionally set Delay Linking. |
 
 
