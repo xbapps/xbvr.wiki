@@ -77,7 +77,7 @@ While Normal day to day matching of new scenes with standard default matching pa
 If you consistently get mismatches, consider changing the matching parameters or consider not trying to match at all.  If correcting mismatching is becoming more work than you are happy with, then don't set up an Alternate site. 
 
 # Suggested Matching Parameters
-I cannot possibly check how well matching works between different sites.  Communality contributions to this section are encouraged.  Note: the default parameters work well for many sites and don't need changing.  Also review a wide range of scenes, changing a parameter to fix one scene mismatch may work, but break other ones.  Deciding the best parameters should take some time-consuming analysis.
+I cannot possibly check how well matching works between different sites.  Community contributions to this section are encouraged.  Note: the default parameters work well for many sites and don't need changing.  Also review a wide range of scenes, changing a parameter to fix one scene mismatch may work, but break other ones.  Deciding the best parameters should take some time-consuming analysis.
 | Main Site | Alternate | Suggestions |
 | --------------- | --------------- | --------------- |
 | Baberotica | SLR    | This may be better off not linking    |
