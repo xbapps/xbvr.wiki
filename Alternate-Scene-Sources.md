@@ -1,4 +1,4 @@
-Alternate Scene Sources allows you to matche scenes from one site with scenes from another site. You might have configured scraping scenes from SexBabesVR, but you have a subscription to an aggregator like SexLikeReal or VRPorn and download from there instead. You can now match the SexBabesVR scenes on SLR or VRPorn with the scenes you scraped directly from SexBabesVR.  This doesn't generate extra scenes; instead, it establishes a link from the scenes scraped from SexBabesVR to corresponding matches on other sites. 
+Alternate Scene Sources allows you to match scenes from one site with scenes from another site. You might have configured scraping scenes from SexBabesVR, but you have a subscription to an aggregator like SexLikeReal or VRPorn and download from there instead. You can now match the SexBabesVR scenes on SLR or VRPorn with the scenes you scraped directly from SexBabesVR.  This doesn't generate extra scenes; instead, it establishes a link from the scenes scraped from SexBabesVR to corresponding matches on other sites. 
 
 # Features
 * Filter scenes which are "Available from Alternate Sites".
@@ -29,7 +29,7 @@ In most cases the default search matching parameters will work well without chan
 The following parameters can be modified for each site.
 * Delay linking (days) - default 0 days.  Will not try to match a scene until x days after it was released.  This is useful for cases like matching LethalHardcoreVr from SLR or VRPorn where a scene will often appear on those sites before they are listed on the LethalHarcore site.
 * Keep Re-linking(days) - default 0. The matching process will keep looking for the best match for x days after the release date, also useful in the cases where the scene may appear on the alternate site first.
-* Ignore scenes released prior to a certain date from the alternate site.  Older scenes can be more problematic, as sites were more lack with their metadata.
+* Ignore scenes released prior to a certain date from the alternate site.  Older scenes can be more problematic, as some sites did not start providing comprehensive tags/metadata until more recently.
 * Title
    * Boost factor for Complete Exact Title matches
    * Boost factor for individual words from the title matching
@@ -61,11 +61,11 @@ There are also a number of Functions you can run
 * **Re-link scenes** Manually run the link process
 
 # Mismatches
-There will inevitably there will be mismatches.  And success matching between sites will vary. e.g. matching between Baberoticavr and VRPorn is fairly successful.  There are all sorts of issues that can arise. 
+There will inevitably be mismatches.  And successful matching will vary between sites. e.g. matching between Baberoticavr and VRPorn is fairly successful.  There are all sorts of issues that can arise. 
 * Baberotica have relatively short scenes, so duration is less useful due to so many more scenes with the same duration.  Actresses are often used multiple times. When a scene can be released on Baberotica and other sites can vary quite a bit.  Some scenes can be released with a title such as "Actor Name 03" and then changed a few days later to a more descriptive title, which is then used long term.  There are scenes that appear on some site but not on Baberotica. Despite these issues, VRPorn still matches surprisingly well.  However, SLR makes things more difficult changing the title and description to something _Completely_ different.  
 * LethalHardcore, SinsVR, and VRConk often have scenes available on alternate sites but not the main site.  
 
-While Normal day to day matching of new scenes with standard default matching parameters may produce good results, initially matching all existing scenes may have more discrepancies, just more options to match scenes with.  If this is a problem and you don't want to manually address mismatches, you can set a start date and ignore old scenes.
+While Normal day-to-day matching of new scenes with standard default matching parameters may produce good results, initially matching all existing scenes may have more discrepancies, just more options to match scenes with.  If this is a problem and you don't want to manually address mismatches, you can set a start date and ignore old scenes.
 
 ## Manually address mismatches
 * For a new scene from an Alternate Source you can search for the correct scene and manually match to it
