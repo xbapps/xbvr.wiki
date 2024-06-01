@@ -91,4 +91,11 @@ I cannot possibly check how well matching works between different sites.  Commun
 
 
 # Additional Notes:
-Do not configure Alternate Source Sites and then use the configuration on an earlier version of XBVR that does not support Alternate Scene Sources.  You will lose the relationship between the Alternate Source and the Main Site and they will just be treated as normal Custom Sites, i.e. it will scrape and create scenes.
+- Do not configure Alternate Source Sites and then use the configuration on an earlier version of XBVR that does not support Alternate Scene Sources.  You will lose the relationship between the Alternate Source and the Main Site and they will just be treated as normal Custom Sites, i.e. it will scrape and create scenes.
+- If you wish to migrate existing scrapers to use the alternate scene feature there are several steps to follow.
+1. For the scraper to be migrated, go to Options -> Scrapers -> Click the three vertical dots next to the scraper -> Select Delete scraped scenes
+2. Options -> Cache -> Reset and Rescan
+3. Advanced -> Create custom site -> Add the scraper as an alternate source
+4. Restart xbvr
+5. Refresh the page and scrape with the new scraper
+This is necessary because deleted scenes are only marked as deleted in the search index, not actually removed from the database. Resetting the index clears them out so alternate sourced scenes are not matched against the deleted scenes.
