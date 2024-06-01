@@ -12,13 +12,15 @@ innodb_buffer_pool_size=1024M
 tmp_table_size=64M
 max_heap_table_size=64M
 query_cache_size=64M
+innodb_strict_mode=OFF
+sql_mode = "NO_ENGINE_SUBSTITUTION"
 ```
 # Installing MariaDB in a container
 1. [MariaDB Container Documentation](https://mariadb.com/kb/en/installing-and-using-mariadb-via-docker/)
 
 
 # Basic Docker Compose with MariaDB
-Alternatively, here is a simple docker-compose.yml example to get XBVR up and running with MariaDB:
+Alternatively, below is a simple docker-compose.yml example to get XBVR up and running with MariaDB. Note that you will want to modify the `my.cnf` as described above.
 ```
 services:
   mariadb:
@@ -45,7 +47,7 @@ services:
 
 # Migrating existing data
 1. Export all data using xbvr's built-in export function (Data import/export)
-2. Once you have xbvr running with MariaDB, import all data.
+2. Once you have xbvr running with MariaDB, import all data. This may take many hours, depending on the number of scraped scenes.
 
 # Connecting xbvr to MariaDB
 1. (from ssh) Log into MariaDB using the root password set earlier
