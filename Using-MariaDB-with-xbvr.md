@@ -79,8 +79,8 @@ mysqldump -u root -p xbvr > xbvr.sql
 ```
 mysql -u root -p
 CREATE DATABASE xbvr CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-CREATE USER 'xbvr'@'%' IDENTIFIED BY 'ghrwmppgrUCK9wxq.';
-GRANT ALL ON xbvr.* to 'xbvr'@'%' IDENTIFIED BY 'ghrwmppgrUCK9wxq.' WITH GRANT OPTION;
+CREATE USER 'xbvr'@'%' IDENTIFIED BY 'MyPassword123';
+GRANT ALL ON xbvr.* to 'xbvr'@'%' IDENTIFIED BY 'MyPassword123' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
 SELECT User, Host FROM mysql.user;
 mysql -u xbvr -p xbvr < xbvr.sql
