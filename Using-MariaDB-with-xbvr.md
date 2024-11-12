@@ -32,6 +32,7 @@ services:
       - MARIADB_DATABASE=xbvr
     volumes:
       - ./mariadb:/var/lib/mysql
+    command: --sql_mode="NO_ENGINE_SUBSTITUTION"
     restart: unless-stopped
   xbvr:
     image: ghcr.io/xbapps/xbvr
