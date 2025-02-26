@@ -90,6 +90,6 @@ POST to https://api.naughtyapi.com/heresphere/auth
     "access": 1
 }
 ```
-You can use tools such as Postman or curl to make the request. Below is an example using curl:
+You can use tools such as Postman or curl to make the request. Below is an example using curl on Windows:
 
 `curl --location "https://api.naughtyapi.com/heresphere/auth" --header "Content-Type: application/json"  --data "{    \"username\" : \"myusername\",    \"password\" : \"my password\"}"`
