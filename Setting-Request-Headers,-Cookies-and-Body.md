@@ -41,7 +41,7 @@ There are several ways to set up the request parameters:
 - **Import settings from a JSON file**.
 - **Use Bundle Import/Export**, turning on the `"Include Config Settings"` option (off by default).
 - **Query the XBVR database**.
-- **Use the XBVR API** between the UI and backend server.
+- **Use the XBVR API** used by the UI and backend server.
 
 The key for the request parameters is the **domain** of the request, followed by `-scraper` or `-trailers`. 
 
