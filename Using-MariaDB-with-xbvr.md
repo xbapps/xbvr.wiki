@@ -39,6 +39,7 @@ services:
     environment:
       - DATABASE_URL=mysql://xbvr:MyPassword123@mariadb:3306/xbvr?charset=utf8mb4&collation=utf8mb4_unicode_ci&parseTime=True&loc=Local
       - DB_CONNECTION_POOL_SIZE="300"
+      - DCONCURRENT_SCRAPERS='6' 
     ports:
       - 9999:9999
     volumes:
