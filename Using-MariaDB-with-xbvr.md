@@ -38,6 +38,7 @@ services:
     image: ghcr.io/xbapps/xbvr
     environment:
       - DATABASE_URL=mysql://xbvr:MyPassword123@mariadb:3306/xbvr?charset=utf8mb4&collation=utf8mb4_unicode_ci&parseTime=True&loc=Local
+      - DB_CONNECTION_POOL_SIZE="400"
     ports:
       - 9999:9999
     volumes:
@@ -100,7 +101,8 @@ cp /volume1/@appdata/MariaDB10/mariadb10/xbvr/../ib_logfile1 /volume1/.backup/xb
 Copy the files back to the MariaDB location, overwriting the existing files.
 
 ## Checking peak connections
-The configuration above uses 400 connections, which should be more than enough for most xbvr use cases. A very large number of custom scrapers may require more. Using MariaDB on low memory devices may need to adjust the number of connections down to save memory.
+The configuration above uses 400 connections, which should be more than enough for most xbvr use cases. Using MariaDB on low memory devices may need to adjust the number of connections down to save memory.
+
 To see the peak number of connections, connect to the database and use the command:
 `SHOW STATUS LIKE '%connect%';`
 
