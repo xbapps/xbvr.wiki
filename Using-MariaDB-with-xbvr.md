@@ -101,9 +101,9 @@ cp /volume1/@appdata/MariaDB10/mariadb10/xbvr/../ib_logfile1 /volume1/.backup/xb
 Copy the files back to the MariaDB location, overwriting the existing files.
 
 ## Checking peak connections
-The configuration above configures MariaDB to allow 400 connections. xbvr is configured to use up to 300, which leaves connections available for database configuration outside xbvr. This should be more than enough for most xbvr use cases. Using MariaDB on low memory devices may need to adjust the number of connections down to save memory.
+The configuration above configures MariaDB to allow 400 connections. xbvr is configured to use up to 300, which leaves connections available for database configuration outside xbvr. This should be more than enough for most xbvr use cases.
 
-To see the peak number of connections, run a full scrape in xbvr then connect to the database with `mysql` and use the command:
+Running MariaDB on low memory devices may require adjusting the number of connections down to save memory. To see the peak number of connections, run a full scrape in xbvr then connect to the database with `mysql` and use the command:
 `SHOW STATUS LIKE '%connect%';`
 
 ## Changing xbvr DB user password
