@@ -1,5 +1,3 @@
-Not yet implemented
-
 You can specify **Request Headers, Cookies, and the Request body** when scraping scenes or viewing trailers via the Heresphere API. Trailers and scrapers have separate configurations, so you could use them to authenticate on the site for trailers but not when scraping. This allows you to scrape the expected public scene data.
 
 This can be useful in scenarios such as bypassing age verification prompts or skipping redirects to advertising pages. The effectiveness of these settings depends entirely on how the site has been implemented.
