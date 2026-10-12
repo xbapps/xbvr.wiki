@@ -20,6 +20,26 @@ Don't want to pick studios? Use a **quality mode** instead (explained below).
 
 ---
 
+## Japanese Mode
+
+Want actress names and scene titles in Japanese? Open the **Japanese mode** fold-out (above Quality modes) and flip the switch.
+
+<img width="700" height="260" alt="preview" src="https://github.com/user-attachments/assets/64952b60-b2d0-4c9d-a0fa-889916fea935" />
+
+- **Actresses** come in exactly as FANZA lists them: `美咲かんな`, `あかね麗（二階堂麗）`. None of XBVR's romaji name fixes apply.
+- **Titles** are the DVD ID followed by the Japanese title: `VRKM-139 【VR】天井特化アングルVR ～隣のお姉さんの誘惑セックス～ 美咲かんな`. JAV titles are LONG.
+- **The English title** goes in the scene's description instead.
+- **Tags** stay English.
+- Old R18.com-era scenes that have no Japanese title keep the English one.
+
+It only applies to scenes as they're scraped or rescraped. To switch scenes you already have, use **Force update scenes** on each studio. Your old Romaji actors stay in the Actors list until you merge or delete them, and switching back does the same thing in reverse.
+
+Scenes that came in through the manual import box only change when you re-import them through the box.
+
+日本語難しい。
+
+This may break DeoVR or HereSphere when you try to feed it a 500 character light novel excerpt in Japanese masquerading as a scene title. You have been warned.
+
 ## Studio scrapers
 
 Every row is one "studio" in XBVR, all are off until you turn them on. The **Site** column shows the "prefixes" you can expect that studio to pull in. You can hover over some elements in XBVR's UI for tooltips.
