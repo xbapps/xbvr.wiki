@@ -1,4 +1,4 @@
-# JAV scrapers (R18.dev)
+# This is a placeholder. These features are not part of XBVR yet. JAV scrapers (R18.dev)
 
 XBVR can now scrape Japanese VR (JAVR) studios the same way it scrapes e.g. SLR or POVR studios: turn a studio on, run it, and every VR scene that studio has released shows up, then new ones as they come out. The data comes from [R18.dev](https://r18.dev), which mirrors FANZA (DMM).
 
